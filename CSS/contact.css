@@ -1,0 +1,131 @@
+.nav {
+  background-color: #1e202b;
+}
+.nav .title {
+  font-size: 0.6rem;
+}
+.navbar {
+  --bs-emphasis-color-rgb: #fff;
+  --bs-navbar-active-color: #009ad8;
+  --bs-navbar-nav-link-padding-x: 1.5rem;
+}
+.navbar-nav {
+  --bs-nav-link-padding-y: 0.1rem;
+}
+@media screen and (min-width: 992px) {
+  .nav-links a {
+    border: 2px solid transparent;
+    border-radius: 2rem;
+    color: white;
+  }
+  .nav-links a:hover {
+    border-color: #009ad8;
+    color: #009ad8;
+  }
+  .navbar-nav .nav-link.active {
+    border: 2px solid #009ad8;
+    border-radius: 2rem;
+    color: #009ad8;
+  }
+}
+@media screen and (max-width: 992px) {
+  .nav-links a {
+    background-color: #262936;
+    text-align: center;
+    padding: 1.2rem 0;
+    border-bottom: 1px solid #ffffff30;
+  }
+}
+.nav button {
+  border: 2px solid transparent;
+  color: white;
+  border-radius: 2.5rem;
+  padding: 1.2rem;
+  transition: all 0.3s;
+}
+.nav button:hover {
+  border-color: #009ad8;
+  color: #009ad8;
+}
+.navbar-toggler:focus {
+  text-decoration: none;
+  outline: 0;
+  box-shadow: 0 0 0 0;
+}
+.contact {
+  background-color: #1e202b;
+}
+.contact .switchPages {
+  background-color: #262936;
+}
+.contact .location {
+  background-color: #262936;
+}
+.contact input,
+.contact textarea {
+  background-color: #1e202b;
+}
+.contact input::placeholder,
+.contact textarea::placeholder {
+  color: #ffffff60;
+}
+.contact textarea {
+  resize: none;
+}
+form .form-control {
+  border: 2px solid #ffffff60;
+}
+form .form-control:hover {
+  border: 2px solid #009ad8;
+}
+form .form-control:focus {
+  --bs-body-color: #ffffff;
+  --bs-body-bg: #1e202b;
+  border: 2px solid #009ad8;
+  outline: 0;
+  box-shadow: 0 0 0 0 transparent;
+}
+.contact button {
+  background-color: #009ad8;
+}
+footer {
+  background-color: #262936;
+}
+footer .form-control {
+  --bs-body-bg: #1e202b;
+}
+footer .form-control::placeholder {
+  color: #ffffff60;
+}
+footer .form-control {
+  border-color: transparent;
+}
+footer .form-control:focus {
+  color: var(--bs-body-color);
+  background-color: var(--bs-body-bg);
+  border-color: transparent;
+  outline: 0;
+  box-shadow: 0 0 0 0 transparent;
+}
+.inputContainer2 {
+  width: 65%;
+}
+.inputContainer2 > button {
+  top: 36%;
+  right: 1%;
+  padding: 0.6rem 1rem;
+  background-color: #009ad8;
+}
+footer .social {
+  color: #009ad8;
+}
+footer .social .circle {
+  width: 3rem;
+  height: 3rem;
+  background-color: #1e202b;
+  transition: all 0.3s;
+}
+footer .social .circle:hover {
+  background-color: #009ad8;
+  color: white;
+}
